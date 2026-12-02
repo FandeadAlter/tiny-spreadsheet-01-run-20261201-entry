@@ -1,0 +1,4 @@
+![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)
+![](https://make.fun/badge/FandeadAlter/tiny-spreadsheet-01-run-20261201-entry/rank.svg)
+![](https://make.fun/badge/FandeadAlter/tiny-spreadsheet-01-run-20261201-entry/reward.svg)
+[b](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
